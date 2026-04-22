@@ -42,7 +42,7 @@ export default function Dashboard() {
   return (
     <div className="min-h-screen bg-zinc-950 text-white">
       <nav className="bg-zinc-900 border-b border-zinc-700 px-6 py-4 flex justify-between items-center">
-        <span className="font-black text-amber-400 text-xl">BURGER SHOP — Admin</span>
+        <span className="font-black text-amber-400 text-xl">PARCE EMPANADAS — Admin</span>
         <button onClick={cerrarSesion} className="text-zinc-400 hover:text-white">
           Cerrar sesion
         </button>
